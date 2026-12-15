@@ -2587,9 +2587,9 @@ $("#cancelSettings").addEventListener("click",closeSettings);
 $("#closeSettings").addEventListener("click",closeSettings);
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!modal.hidden)closeSettings();});
 modal.addEventListener("click",e=>{if(e.target===modal)closeSettings();});
-function setModeSeg(mode){$$("#modeSeg .seg-btn").forEach(b=>b.classList.toggle("active",b.dataset.mode===mode));
+function setModeSeg(mode){$$('#modeSeg button[data-mode]').forEach(b=>b.classList.toggle("active",b.dataset.mode===mode));
   $("#cloudFields").hidden=mode!=="cloud";$("#localFields").hidden=mode==="cloud";}
-$("#modeSeg").addEventListener("click",e=>{const b=e.target.closest(".seg-btn");if(b)setModeSeg(b.dataset.mode);});
+$("#modeSeg").addEventListener("click",e=>{const b=e.target.closest('button[data-mode]');if(b)setModeSeg(b.dataset.mode);});
 const PRESETS={
   deepseek:{baseUrl:"https://api.deepseek.com/v1",model:"deepseek-chat"},
   ark:{baseUrl:"https://ark.cn-beijing.volces.com/api/v3",model:""},
