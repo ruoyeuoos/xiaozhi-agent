@@ -237,6 +237,65 @@ input,textarea,select{font-family:inherit;color:inherit}
 .m-body .assistant-content,.msg.user .user-bubble{font-size:var(--msg-fs)}
 .composer textarea{font-size:var(--input-fs)}
 
+/* 办公工具箱 */
+.main{position:relative}
+.office{position:absolute;top:0;left:0;right:0;bottom:0;z-index:30;background:var(--bg);display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column}
+.of-head{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;gap:14px;padding:11px 18px;border-bottom:1px solid var(--border);background:var(--panel);-webkit-box-flex:0;-ms-flex:none;flex:none}
+.of-title{font-weight:700;font-size:15px;color:var(--text)}
+.of-sub{font-size:12px;color:var(--faint);font-weight:400;margin-left:8px}
+.of-body{-webkit-box-flex:1;-ms-flex:1;flex:1;display:-webkit-box;display:-ms-flexbox;display:flex;min-height:0}
+.of-nav{width:152px;-webkit-box-flex:0;-ms-flex:none;flex:none;border-right:1px solid var(--border);padding:12px 8px;overflow-y:auto;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;gap:2px}
+.of-nav .of-group{font-size:11px;color:var(--faint);font-weight:700;padding:10px 10px 4px;letter-spacing:.5px}
+.of-nav button{text-align:left;padding:8px 10px;border-radius:8px;font-size:13px;color:var(--muted);font-weight:600;white-space:nowrap}
+.of-nav button:hover{background:var(--hover);color:var(--text)}
+.of-nav button.active{background:var(--accent-soft);color:var(--accent)}
+.of-panels{-webkit-box-flex:1;-ms-flex:1;flex:1;overflow-y:auto;padding:22px 26px;min-width:0}
+.of-panel{display:none;max-width:940px;margin:0 auto}
+.of-panel.active{display:block}
+.of-panel h2{font-size:18px;margin:0 0 5px;color:var(--text)}
+.of-desc{font-size:13px;color:var(--muted);margin:0 0 16px;line-height:1.7}
+.of-drop{border:1.5px dashed var(--border-strong);border-radius:14px;padding:26px 18px;text-align:center;color:var(--muted);cursor:pointer;background:var(--panel);-webkit-transition:border-color .15s,background .15s;transition:border-color .15s,background .15s}
+.of-drop:hover,.of-drop.drag{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.of-drop .big{font-size:14px;font-weight:700;color:var(--text);margin-bottom:6px}
+.of-drop .small{font-size:12px;color:var(--faint);line-height:1.6}
+.of-optrow{display:-webkit-box;display:-ms-flexbox;display:flex;-ms-flex-wrap:wrap;flex-wrap:wrap;-webkit-box-align:center;-ms-flex-align:center;align-items:center;gap:14px;margin:14px 0}
+.of-opt{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;gap:7px;font-size:13px;color:var(--text)}
+.of-opt input[type=number],.of-opt input[type=text],.of-opt select{border:1px solid var(--border-strong);border-radius:8px;padding:6px 9px;font-size:13px;background:var(--bg);color:var(--text);min-width:70px}
+.of-actions{display:-webkit-box;display:-ms-flexbox;display:flex;-ms-flex-wrap:wrap;flex-wrap:wrap;gap:9px;margin:14px 0}
+.btn.sm{padding:6px 12px;font-size:12.5px}
+.of-out{margin-top:16px}
+.of-fileitem{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:justify;-ms-flex-pack:justify;justify-content:space-between;gap:10px;padding:9px 12px;border:1px solid var(--border);border-radius:10px;margin-bottom:8px;font-size:13px;background:var(--panel)}
+.of-fileitem .fname{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.of-fileitem .meta{color:var(--faint);font-size:12px;-webkit-box-flex:0;-ms-flex:none;flex:none}
+.of-tablewrap{overflow:auto;border:1px solid var(--border);border-radius:10px;max-height:430px;background:var(--panel)}
+table.of-grid{border-collapse:collapse;width:100%;font-size:12.5px}
+.of-grid th,.of-grid td{border:1px solid var(--border);padding:6px 9px;text-align:left;white-space:nowrap;max-width:300px;overflow:hidden;text-overflow:ellipsis;color:var(--text)}
+.of-grid th{position:sticky;top:0;background:var(--user-bubble);z-index:1;font-weight:700}
+.of-textarea{width:100%;min-height:280px;border:1px solid var(--border-strong);border-radius:10px;padding:12px;font-size:13px;line-height:1.7;background:var(--panel);color:var(--text);font-family:ui-monospace,Consolas,monospace;resize:vertical;-webkit-box-sizing:border-box;box-sizing:border-box}
+.of-kv{font-size:12.5px;color:var(--faint);margin:6px 0}
+.of-field{margin-bottom:13px}
+.of-field label{display:block;font-size:12.5px;font-weight:700;color:var(--muted);margin-bottom:5px}
+.of-field input,.of-field textarea,.of-field select{width:100%;border:1px solid var(--border-strong);border-radius:9px;padding:9px 11px;font-size:13.5px;background:var(--bg);color:var(--text);-webkit-box-sizing:border-box;box-sizing:border-box}
+.of-field textarea{min-height:130px;line-height:1.7;resize:vertical}
+.of-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.of-word{background:#fff;color:#111;padding:36px 42px;border-radius:10px;min-height:320px;line-height:1.9;font-size:14.5px;box-shadow:0 2px 14px rgba(0,0,0,.1);outline:none;overflow:auto}
+.of-word h1{text-align:center;font-size:21px;margin:0 0 20px;font-weight:700}
+.of-word p{margin:0 0 10px}
+.of-word .w-to{font-weight:600}
+.of-word .w-body{text-indent:2em;white-space:pre-wrap}
+.of-word .w-sign{text-align:right;margin-top:22px}
+.of-editgrid td[contenteditable],.of-editgrid th[contenteditable]{white-space:normal;min-width:70px}
+.of-diritem{cursor:pointer}
+.of-diritem:hover{background:var(--hover)}
+@media(max-width:760px){
+  .of-body{-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column}
+  .of-nav{width:auto;-webkit-box-orient:horizontal;-webkit-box-direction:normal;-ms-flex-direction:row;flex-direction:row;overflow-x:auto;border-right:none;border-bottom:1px solid var(--border);padding:8px}
+  .of-nav .of-group{display:none}
+  .of-panels{padding:16px 13px}
+  .of-form-grid{grid-template-columns:1fr}
+  .of-sub{display:none}
+}
+
 /* 设置中心 */
 .modal.wide{width:min(720px,100%)}
 .settings-layout{display:grid;grid-template-columns:138px 1fr;gap:22px;align-items:start}
@@ -365,6 +424,7 @@ pre code.hljs{display:block;overflow-x:auto;padding:1em}code.hljs{padding:3px 5p
         <span class="mode-pill" id="modePill">本地执行引擎</span>
       </div>
       <div class="tb-right">
+        <button class="icon-btn" id="officeBtn" title="办公工具箱"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></button>
         <button class="icon-btn" id="themeBtn2" title="切换主题"><span id="themeIcon2"></span></button>
         <button class="icon-btn" id="settingsBtn2" title="设置"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>
       </div>
@@ -444,6 +504,216 @@ pre code.hljs{display:block;overflow-x:auto;padding:1em}code.hljs{padding:3px 5p
           <button type="button" class="send stop" id="stopBtn" hidden aria-label="停止"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="6" width="12" height="12" rx="2"/></svg></button>
         </form>
         <div class="disclaimer">对话与密钥仅保存在本机</div>
+      </div>
+    </div>
+
+    <!-- 办公工具箱 -->
+    <div class="office" id="officeView" hidden>
+      <div class="of-head">
+        <button class="btn ghost sm" id="ofBack" type="button">← 返回对话</button>
+        <div class="of-title">办公工具箱<span class="of-sub">文件均在本机浏览器内处理，不上传服务器</span></div>
+      </div>
+      <div class="of-body">
+        <nav class="of-nav" id="ofNav">
+          <div class="of-group">文档表格</div>
+          <button type="button" class="active" data-tab="sheet">表格转换</button>
+          <button type="button" data-tab="doc">文档提取</button>
+          <div class="of-group">批量文件</div>
+          <button type="button" data-tab="image">图片压缩</button>
+          <button type="button" data-tab="rename">批量重命名</button>
+          <button type="button" data-tab="zip">打包 ZIP</button>
+          <div class="of-group">办公生成</div>
+          <button type="button" data-tab="write">公文生成</button>
+          <button type="button" data-tab="newtable">新建表格</button>
+          <div class="of-group">本机联动</div>
+          <button type="button" data-tab="folder">文件夹联动</button>
+        </nav>
+
+        <div class="of-panels">
+          <!-- 表格转换 -->
+          <section class="of-panel active" data-tab="sheet">
+            <h2>表格查看与转换</h2>
+            <p class="of-desc">读取 Excel（.xlsx/.xls）与 CSV，切换工作表、清洗数据，导出 XLSX 或 CSV；多个 CSV 可纵向合并。</p>
+            <label class="of-drop" id="sheetDrop">
+              <div class="big">点击选择，或把表格拖到这里</div>
+              <div class="small">.xlsx / .xls / .csv；多选 CSV 可用于合并</div>
+              <input type="file" id="sheetFiles" accept=".xlsx,.xls,.csv" multiple hidden>
+            </label>
+            <div class="of-optrow" id="sheetOpt" hidden>
+              <label class="of-opt">文件<select id="sheetFileSel"></select></label>
+              <label class="of-opt">工作表<select id="sheetNameSel"></select></label>
+              <label class="of-opt"><input type="checkbox" id="sheetTrim" checked>去首尾空格</label>
+              <label class="of-opt"><input type="checkbox" id="sheetNoEmpty" checked>删全空行</label>
+              <label class="of-opt"><input type="checkbox" id="sheetUnique">去重复行</label>
+              <button class="btn ghost sm" id="sheetApply" type="button">应用清洗</button>
+            </div>
+            <div class="of-actions" id="sheetActions" hidden>
+              <button class="btn primary sm" id="exportXlsx" type="button">导出 XLSX</button>
+              <button class="btn ghost sm" id="exportCsv" type="button">导出 CSV</button>
+              <button class="btn ghost sm" id="mergeCsv" type="button">合并所选 CSV</button>
+              <span class="of-kv" id="sheetStat"></span>
+            </div>
+            <div class="of-out" id="sheetPreview"></div>
+          </section>
+
+          <!-- 文档提取 -->
+          <section class="of-panel" data-tab="doc">
+            <h2>文档文字提取</h2>
+            <p class="of-desc">从 Word（.docx）、PDF、TXT、Markdown、CSV、JSON 等提取纯文字，可复制、下载，或送入对话框让小执总结/处理。</p>
+            <label class="of-drop" id="docDrop">
+              <div class="big">点击选择，或把文档拖到这里</div>
+              <div class="small">.docx / .pdf / .txt / .md / .csv / .json / .log，可多个</div>
+              <input type="file" id="docFiles" accept=".docx,.pdf,.txt,.md,.csv,.json,.log,.xml,.html,.htm" multiple hidden>
+            </label>
+            <div class="of-actions">
+              <button class="btn primary sm" id="docCopy" type="button">复制文字</button>
+              <button class="btn ghost sm" id="docTxt" type="button">下载 TXT</button>
+              <button class="btn ghost sm" id="docToChat" type="button">送入对话框</button>
+              <span class="of-kv" id="docStat"></span>
+            </div>
+            <textarea class="of-textarea" id="docText" placeholder="提取出的文字会显示在这里，也可以直接粘贴/编辑…"></textarea>
+          </section>
+
+          <!-- 图片压缩 -->
+          <section class="of-panel" data-tab="image">
+            <h2>图片批量压缩</h2>
+            <p class="of-desc">在本机缩放并压缩 JPG / PNG / WebP，可单张下载，也可打包成 ZIP；不会上传图片。</p>
+            <label class="of-drop" id="imgDrop">
+              <div class="big">点击选择，或把图片拖到这里</div>
+              <div class="small">支持多选</div>
+              <input type="file" id="imgFiles" accept="image/*" multiple hidden>
+            </label>
+            <div class="of-optrow">
+              <label class="of-opt">质量<input type="range" id="imgQuality" min="0.3" max="1" step="0.01" value="0.72"><span id="imgQVal">72%</span></label>
+              <label class="of-opt">最大宽度<input type="number" id="imgMaxW" value="1920" min="0" step="10">px（0=原尺寸）</label>
+              <label class="of-opt">格式
+                <select id="imgFmt"><option value="auto">保持原格式</option><option value="image/jpeg">JPG</option><option value="image/png">PNG</option><option value="image/webp">WebP</option></select>
+              </label>
+              <button class="btn primary sm" id="imgRun" type="button">开始压缩</button>
+              <button class="btn ghost sm" id="imgZip" type="button" hidden>全部打包 ZIP</button>
+              <button class="btn ghost sm" id="imgToFolder" type="button" hidden>写入授权文件夹</button>
+            </div>
+            <div class="of-out" id="imgList"></div>
+          </section>
+
+          <!-- 批量重命名 -->
+          <section class="of-panel" data-tab="rename">
+            <h2>批量重命名</h2>
+            <p class="of-desc">按前缀、序号、查找替换批量生成新文件名；结果通过单文件下载或 ZIP 获得，不会直接改动原文件。授权文件夹后可直接写回。</p>
+            <label class="of-drop" id="rnDrop">
+              <div class="big">点击选择，或把文件拖到这里</div>
+              <div class="small">任意类型，可多选</div>
+              <input type="file" id="rnFiles" multiple hidden>
+            </label>
+            <div class="of-optrow">
+              <label class="of-opt">方式
+                <select id="rnMode">
+                  <option value="seqPrefix">前缀+序号</option>
+                  <option value="seqAppend">原名+序号</option>
+                  <option value="prefixName">前缀+原名</option>
+                  <option value="replace">查找替换</option>
+                </select>
+              </label>
+              <label class="of-opt">前缀<input type="text" id="rnPrefix" value="文件_"></label>
+              <label class="of-opt">起始<input type="number" id="rnStart" value="1" min="0" step="1"></label>
+              <label class="of-opt">位数<input type="number" id="rnPad" value="2" min="1" max="8" step="1"></label>
+              <label class="of-opt">查找<input type="text" id="rnFind"></label>
+              <label class="of-opt">替换为<input type="text" id="rnRepl"></label>
+            </div>
+            <div class="of-actions">
+              <button class="btn primary sm" id="rnPreview" type="button">生成新文件名</button>
+              <button class="btn ghost sm" id="rnZip" type="button" hidden>按新名打包 ZIP</button>
+              <button class="btn ghost sm" id="rnToFolder" type="button" hidden>写入授权文件夹</button>
+            </div>
+            <div class="of-out" id="rnList"></div>
+          </section>
+
+          <!-- ZIP -->
+          <section class="of-panel" data-tab="zip">
+            <h2>打包 ZIP</h2>
+            <p class="of-desc">选择多个文件，或选择整个文件夹（保留目录结构），在本机生成压缩包。</p>
+            <div class="of-actions">
+              <label class="btn ghost sm" for="zipFiles" style="cursor:pointer">选择文件</label>
+              <input type="file" id="zipFiles" multiple hidden>
+              <label class="btn ghost sm" for="zipDir" style="cursor:pointer">选择整个文件夹</label>
+              <input type="file" id="zipDir" webkitdirectory directory multiple hidden>
+              <button class="btn primary sm" id="zipGo" type="button">生成 ZIP</button>
+              <span class="of-kv" id="zipStat"></span>
+            </div>
+            <div class="of-out" id="zipList"></div>
+          </section>
+
+          <!-- 公文生成 -->
+          <section class="of-panel" data-tab="write">
+            <h2>公文 / 邮件生成</h2>
+            <p class="of-desc">填写要点生成规范版式，可直接在预览中修改，再导出 Word（.doc）、TXT 或复制全文。</p>
+            <div class="of-form-grid">
+              <div class="of-field"><label>模板</label>
+                <select id="wTpl">
+                  <option value="notice">通知</option>
+                  <option value="leave">请假条</option>
+                  <option value="email">工作邮件</option>
+                  <option value="meeting">会议纪要</option>
+                  <option value="free">通用文档</option>
+                </select>
+              </div>
+              <div class="of-field"><label>标题</label><input type="text" id="wTitle" placeholder="如：关于开展季度盘点的通知"></div>
+              <div class="of-field"><label>称呼 / 主送</label><input type="text" id="wTo" placeholder="如：各部门、王经理"></div>
+              <div class="of-field"><label>署名 / 部门</label><input type="text" id="wSign" placeholder="如：综合管理部"></div>
+              <div class="of-field" style="grid-column:1/-1"><label>正文（可分行）</label><textarea id="wBody" placeholder="把要点逐行写下，生成后可继续修改"></textarea></div>
+              <div class="of-field"><label>日期</label><input type="date" id="wDate"></div>
+            </div>
+            <div class="of-actions">
+              <button class="btn primary sm" id="wGen" type="button">生成预览</button>
+              <button class="btn ghost sm" id="wDoc" type="button">导出 Word</button>
+              <button class="btn ghost sm" id="wCopy" type="button">复制全文</button>
+              <button class="btn ghost sm" id="wTxt" type="button">下载 TXT</button>
+            </div>
+            <div class="of-word" id="wPreview" contenteditable="true" spellcheck="false"></div>
+          </section>
+
+          <!-- 新建表格 -->
+          <section class="of-panel" data-tab="newtable">
+            <h2>新建数据表格</h2>
+            <p class="of-desc">设定行列后直接在格子中填写，支持增删行列，导出 XLSX 或 CSV。</p>
+            <div class="of-optrow">
+              <label class="of-opt">行<input type="number" id="tRows" value="8" min="1" max="500"></label>
+              <label class="of-opt">列<input type="number" id="tCols" value="4" min="1" max="100"></label>
+              <button class="btn primary sm" id="tBuild" type="button">生成表格</button>
+              <button class="btn ghost sm" id="tAddR" type="button">加行</button>
+              <button class="btn ghost sm" id="tAddC" type="button">加列</button>
+              <button class="btn ghost sm" id="tDelR" type="button">删末行</button>
+              <button class="btn ghost sm" id="tDelC" type="button">删末列</button>
+            </div>
+            <div class="of-actions">
+              <button class="btn primary sm" id="tXlsx" type="button">导出 XLSX</button>
+              <button class="btn ghost sm" id="tCsv" type="button">导出 CSV</button>
+            </div>
+            <div class="of-tablewrap"><table class="of-grid of-editgrid" id="tGrid"></table></div>
+          </section>
+
+          <!-- 文件夹联动 -->
+          <section class="of-panel" data-tab="folder">
+            <h2>授权文件夹联动</h2>
+            <p class="of-desc">用 Chrome / Edge 选择一个工作文件夹并授权读写，可读取其中文本文件，并把压缩、重命名等结果写入“小执输出”子文件夹。授权仅在本次页面会话有效。</p>
+            <div class="of-drop" id="fUnsupported" hidden>当前浏览器不支持文件夹读写（需 Chrome / Edge 86+）。可直接使用上方的上传、下载与 ZIP 功能。</div>
+            <div id="fSupported">
+              <div class="of-actions">
+                <button class="btn primary sm" id="fPick" type="button">选择工作文件夹</button>
+                <span class="of-kv" id="fDir">尚未选择</span>
+              </div>
+              <div class="of-actions">
+                <button class="btn ghost sm" id="fWriteLast" type="button" hidden>把最近处理结果写入该文件夹</button>
+              </div>
+              <div class="of-field"><label>直接写入文本文件</label>
+                <input type="text" id="fMemoName" placeholder="文件名，如：盘点备注.txt">
+              </div>
+              <div class="of-field"><textarea id="fMemoText" placeholder="文件内容…"></textarea></div>
+              <button class="btn primary sm" id="fMemoSave" type="button">保存到所选文件夹</button>
+              <div class="of-out" id="fList"></div>
+            </div>
+          </section>
+        </div>
       </div>
     </div>
   </main>
@@ -2928,6 +3198,462 @@ const sidebar=$("#sidebar"),mask=$("#mask");
 function openDrawer(){sidebar.classList.add("open");mask.classList.add("show");}
 function closeDrawer(){sidebar.classList.remove("open");mask.classList.remove("show");}
 $("#menuBtn").addEventListener("click",openDrawer);mask.addEventListener("click",closeDrawer);
+
+/* ================= 办公工具箱 ================= */
+var office=$("#officeView");
+function openOffice(){if(!office)return;office.hidden=false;if(typeof closeDrawer==="function")closeDrawer();}
+function closeOffice(){if(office)office.hidden=true;}
+$("#officeBtn").addEventListener("click",openOffice);
+$("#ofBack").addEventListener("click",closeOffice);
+$("#ofNav").addEventListener("click",function(e){
+  var b=e.target.closest("button[data-tab]");if(!b)return;var name=b.dataset.tab;
+  $$("#ofNav button[data-tab]").forEach(function(x){x.classList.toggle("active",x===b);});
+  $$(".of-panel").forEach(function(p){p.classList.toggle("active",p.dataset.tab===name);});
+});
+
+var OF_LIB_URLS={
+  xlsx:"https://fastly.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js",
+  mammoth:"https://fastly.jsdelivr.net/npm/mammoth@1.6.0/mammoth.browser.min.js",
+  jszip:"https://fastly.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js",
+  pdf:"https://fastly.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"
+};
+var OF_PDF_WORKER="https://fastly.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js";
+var ofLibPromise={};
+function ofLib(name){
+  var ready={xlsx:!!window.XLSX,mammoth:!!window.mammoth,jszip:!!window.JSZip,pdf:!!window.pdfjsLib}[name];
+  if(ready)return Promise.resolve();
+  if(ofLibPromise[name])return ofLibPromise[name];
+  ofLibPromise[name]=new Promise(function(res,rej){
+    var s=document.createElement("script");s.src=OF_LIB_URLS[name];s.async=true;
+    s.onload=function(){if(name==="pdf"&&window.pdfjsLib){try{window.pdfjsLib.GlobalWorkerOptions.workerSrc=OF_PDF_WORKER;}catch(e){}}res();};
+    s.onerror=function(){ofLibPromise[name]=null;rej(new Error("解析库加载失败，请检查网络后重试"));};
+    document.head.appendChild(s);
+  });
+  return ofLibPromise[name];
+}
+function ofFmtSize(n){if(n<1024)return n+" B";if(n<1048576)return (n/1024).toFixed(1)+" KB";return (n/1048576).toFixed(2)+" MB";}
+function ofDownload(blob,name){var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){try{URL.revokeObjectURL(a.href);}catch(e){}},2500);}
+function ofReadBuf(file){return new Promise(function(res,rej){var fr=new FileReader();fr.onload=function(){res(fr.result);};fr.onerror=function(){rej(new Error("read fail"));};fr.readAsArrayBuffer(file);});}
+function ofReadText(file){return new Promise(function(res,rej){var fr=new FileReader();fr.onload=function(){res(fr.result);};fr.onerror=function(){rej(new Error("read fail"));};fr.readAsText(file,"utf-8");});}
+function ofEsc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+function ofBaseName(name){var i=name.lastIndexOf(".");return i>0?name.slice(0,i):name;}
+function ofExt(name){var i=name.lastIndexOf(".");return i>=0?name.slice(i).toLowerCase():"";}
+function ofCopyText(text){
+  if(navigator.clipboard&&navigator.clipboard.writeText)return navigator.clipboard.writeText(text);
+  return new Promise(function(res){var ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");}catch(e){}ta.remove();res();});
+}
+function ofBindDrop(dropId,inputId,cb){
+  var drop=$("#"+dropId),input=$("#"+inputId);if(!drop||!input)return;
+  input.addEventListener("change",function(){cb(input.files);});
+  ["dragenter","dragover"].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.classList.add("drag");});});
+  ["dragleave","drop"].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.classList.remove("drag");});});
+  drop.addEventListener("drop",function(e){if(e.dataTransfer&&e.dataTransfer.files)cb(e.dataTransfer.files);});
+}
+function ofColCount(rows){var n=0;(rows||[]).forEach(function(r){if(r&&r.length>n)n=r.length;});return n;}
+function ofRenderTable(container,rows,maxRows){
+  if(typeof container==="string")container=$("#"+container);
+  container.innerHTML="";
+  if(!rows||!rows.length){container.textContent="（无数据）";return;}
+  var wrap=document.createElement("div");wrap.className="of-tablewrap";
+  var table=document.createElement("table");table.className="of-grid";
+  var thead=document.createElement("thead"),tbody=document.createElement("tbody");
+  var lim=Math.min(rows.length,maxRows||200);
+  for(var r=0;r<lim;r++){
+    var tr=document.createElement("tr"),cells=rows[r]||[];
+    for(var c=0;c<cells.length;c++){
+      var cell=document.createElement(r===0?"th":"td");cell.textContent=cells[c]==null?"":String(cells[c]);tr.appendChild(cell);
+    }
+    if(r===0)thead.appendChild(tr);else tbody.appendChild(tr);
+  }
+  table.appendChild(thead);table.appendChild(tbody);wrap.appendChild(table);container.appendChild(wrap);
+  if(rows.length>lim){var tip=document.createElement("div");tip.className="of-kv";tip.textContent="仅预览前 "+lim+" 行，导出会包含全部 "+rows.length+" 行。";container.appendChild(tip);}
+}
+
+/* ---- 表格转换 ---- */
+var OF_SHEET={files:[],fileIdx:0,wb:null,sheetName:"",rows:[]};
+ofBindDrop("sheetDrop","sheetFiles",function(files){
+  ofLib("xlsx").then(function(){OF_SHEET.files=Array.prototype.slice.call(files);OF_SHEET.fileIdx=0;loadSheetFile();}).catch(function(e){toast(e.message);});
+});
+function loadSheetFile(){
+  var f=OF_SHEET.files[OF_SHEET.fileIdx];if(!f)return;
+  ofReadBuf(f).then(function(buf){
+    OF_SHEET.wb=XLSX.read(buf,{type:"array"});
+    var fs=$("#sheetFileSel");fs.innerHTML="";
+    OF_SHEET.files.forEach(function(x,i){var o=document.createElement("option");o.value=i;o.textContent=x.name;fs.appendChild(o);});
+    fs.value=String(OF_SHEET.fileIdx);
+    $("#sheetOpt").hidden=false;$("#sheetActions").hidden=false;
+    fillSheetNames();
+  }).catch(function(){toast("表格读取失败，请确认文件未损坏");});
+}
+function fillSheetNames(){
+  var sel=$("#sheetNameSel");sel.innerHTML="";
+  OF_SHEET.wb.SheetNames.forEach(function(n){var o=document.createElement("option");o.value=n;o.textContent=n;sel.appendChild(o);});
+  OF_SHEET.sheetName=OF_SHEET.wb.SheetNames[0];sel.value=OF_SHEET.sheetName;
+  readSheetRows();
+}
+function cleanRows(rows){
+  var trim=$("#sheetTrim").checked,noEmpty=$("#sheetNoEmpty").checked,uniq=$("#sheetUnique").checked;
+  var out=[],seen={};
+  for(var i=0;i<rows.length;i++){
+    var r=(rows[i]||[]).slice();
+    if(trim)for(var j=0;j<r.length;j++)r[j]=String(r[j]==null?"":r[j]).replace(/^\s+|\s+$/g,"");
+    var empty=r.every(function(x){return String(x==null?"":x).trim()==="";});
+    if(noEmpty&&empty)continue;
+    var key=r.join("\u0001");
+    if(uniq&&seen[key])continue;
+    seen[key]=1;out.push(r);
+  }
+  return out;
+}
+function readSheetRows(){
+  if(!OF_SHEET.wb)return;
+  var ws=OF_SHEET.wb.Sheets[OF_SHEET.sheetName];
+  var raw=XLSX.utils.sheet_to_json(ws,{header:1,raw:false,defval:""});
+  OF_SHEET.rows=cleanRows(raw);
+  renderSheet();
+}
+function renderSheet(){
+  $("#sheetStat").textContent=OF_SHEET.rows.length+" 行 × "+ofColCount(OF_SHEET.rows)+" 列";
+  ofRenderTable($("#sheetPreview"),OF_SHEET.rows,200);
+}
+$("#sheetFileSel").addEventListener("change",function(){OF_SHEET.fileIdx=parseInt(this.value,10)||0;loadSheetFile();});
+$("#sheetNameSel").addEventListener("change",function(){OF_SHEET.sheetName=this.value;readSheetRows();});
+$("#sheetApply").addEventListener("click",readSheetRows);
+function sheetBlob(bookType){
+  var ws=XLSX.utils.aoa_to_sheet(OF_SHEET.rows);
+  if(bookType==="csv"){
+    var csv=XLSX.utils.sheet_to_csv(ws);
+    return new Blob(["\uFEFF"+csv],{type:"text/csv;charset=utf-8"});
+  }
+  var wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,ws,"Sheet1");
+  var out=XLSX.write(wb,{bookType:"xlsx",type:"array"});
+  return new Blob([out],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"});
+}
+$("#exportXlsx").addEventListener("click",function(){
+  if(!OF_SHEET.rows.length)return toast("没有可导出的数据");
+  ofDownload(sheetBlob("xlsx"),ofBaseName(OF_SHEET.files[OF_SHEET.fileIdx].name)+"_处理.xlsx");
+});
+$("#exportCsv").addEventListener("click",function(){
+  if(!OF_SHEET.rows.length)return toast("没有可导出的数据");
+  ofDownload(sheetBlob("csv"),ofBaseName(OF_SHEET.files[OF_SHEET.fileIdx].name)+"_处理.csv");
+});
+$("#mergeCsv").addEventListener("click",function(){
+  var files=OF_SHEET.files.filter(function(f){return /\.csv$/i.test(f.name);});
+  if(files.length<2)return toast("请一次选择至少 2 个 CSV 文件");
+  Promise.all(files.map(function(f){
+    return ofReadBuf(f).then(function(b){var wb=XLSX.read(b,{type:"array"});return XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]],{header:1,raw:false,defval:""});});
+  })).then(function(arr){
+    var merged=[];
+    arr.forEach(function(rows,i){var cleaned=cleanRows(rows);if(i>0&&cleaned.length)cleaned=cleaned.slice(1);merged=merged.concat(cleaned);});
+    OF_SHEET.rows=merged;renderSheet();toast("已合并 "+files.length+" 个 CSV，可导出");
+  }).catch(function(){toast("CSV 合并失败");});
+});
+
+/* ---- 文档提取 ---- */
+var OF_DOC={text:""};
+ofBindDrop("docDrop","docFiles",function(files){
+  files=Array.prototype.slice.call(files);
+  $("#docStat").textContent="正在解析…";
+  Promise.all(files.map(extractOne)).then(function(parts){
+    OF_DOC.text=parts.join("\n\n");
+    $("#docText").value=OF_DOC.text;updateDocStat();toast("文字提取完成");
+  }).catch(function(e){$("#docStat").textContent="";toast(e.message||"部分文件解析失败");});
+});
+function extractOne(file){
+  var ext=ofExt(file.name);
+  if(ext===".docx"){
+    return ofLib("mammoth").then(function(){return ofReadBuf(file);}).then(function(buf){
+      return mammoth.extractRawText({arrayBuffer:buf});
+    }).then(function(r){return "【"+file.name+"】\n"+r.value;});
+  }
+  if(ext===".pdf"){
+    return ofLib("pdf").then(function(){return extractPdf(file);}).then(function(txt){return "【"+file.name+"】\n"+txt;});
+  }
+  return ofReadText(file).then(function(txt){return "【"+file.name+"】\n"+txt;});
+}
+async function extractPdf(file){
+  var buf=await ofReadBuf(file);
+  var pdf=await pdfjsLib.getDocument({data:buf}).promise;
+  var out=[];
+  for(var p=1;p<=pdf.numPages;p++){
+    var page=await pdf.getPage(p);
+    var tc=await page.getTextContent();
+    out.push(tc.items.map(function(it){return it.str;}).join(" "));
+  }
+  return out.join("\n");
+}
+function updateDocStat(){var n=$("#docText").value.length;$("#docStat").textContent=n?("共 "+n+" 字符"):"";}
+$("#docText").addEventListener("input",updateDocStat);
+$("#docCopy").addEventListener("click",function(){var t=$("#docText").value;if(!t)return toast("暂无文字");ofCopyText(t).then(function(){toast("已复制");});});
+$("#docTxt").addEventListener("click",function(){var t=$("#docText").value;if(!t)return toast("暂无文字");ofDownload(new Blob([t],{type:"text/plain;charset=utf-8"}),"提取文字.txt");});
+$("#docToChat").addEventListener("click",function(){
+  var t=$("#docText").value.trim();if(!t)return toast("暂无文字");
+  var inp=$("#input");
+  inp.value="请帮我总结并处理以下内容：\n\n"+t.slice(0,30000);
+  inp.dispatchEvent(new Event("input"));closeOffice();inp.focus();toast("已填入对话框，确认后发送");
+});
+
+/* ---- 批量：图片压缩 ---- */
+var OF_IMG={items:[]},OF_RN={files:[],pairs:[]},OF_lastOutputs=[],OF_DIR=null;
+function ofZipOutputs(outputs,zipName){
+  return ofLib("jszip").then(function(){
+    var zip=new JSZip();
+    outputs.forEach(function(o){zip.file(o.name,o.blob);});
+    return zip.generateAsync({type:"blob"});
+  }).then(function(blob){ofDownload(blob,zipName);});
+}
+ofBindDrop("imgDrop","imgFiles",function(files){
+  files=Array.prototype.filter.call(files,function(f){return f.type.indexOf("image/")===0;});
+  if(!files.length)return toast("请选择图片文件");
+  compressImages(files);
+});
+$("#imgQuality").addEventListener("input",function(){$("#imgQVal").textContent=Math.round(parseFloat(this.value)*100)+"%";});
+function compressImages(files){
+  var q=parseFloat($("#imgQuality").value),maxW=parseInt($("#imgMaxW").value,10)||0,fmt=$("#imgFmt").value;
+  $("#imgList").innerHTML='<div class="of-kv">正在压缩…</div>';
+  Promise.all(files.map(function(f){return compressOne(f,q,maxW,fmt);})).then(function(items){
+    OF_IMG.items=items.filter(Boolean);
+    OF_lastOutputs=OF_IMG.items.map(function(it){return {name:it.name,blob:it.blob};});
+    renderImgList();
+    $("#imgZip").hidden=OF_IMG.items.length===0;
+    $("#imgToFolder").hidden=!(OF_DIR&&OF_IMG.items.length);
+    toast("压缩完成");
+  });
+}
+function compressOne(file,q,maxW,fmt){
+  return new Promise(function(res){
+    var url=URL.createObjectURL(file),img=new Image();
+    img.onload=function(){
+      var w=img.width,h=img.height;
+      if(maxW&&w>maxW){h=Math.round(h*maxW/w);w=maxW;}
+      var cv=document.createElement("canvas");cv.width=w;cv.height=h;
+      var ctx=cv.getContext("2d");
+      var outType=fmt==="auto"?(file.type==="image/png"?"image/png":"image/jpeg"):fmt;
+      if(outType==="image/jpeg"){ctx.fillStyle="#ffffff";ctx.fillRect(0,0,w,h);}
+      ctx.drawImage(img,0,0,w,h);
+      URL.revokeObjectURL(url);
+      cv.toBlob(function(blob){
+        if(!blob)return res(null);
+        var ext=outType==="image/png"?".png":(outType==="image/webp"?".webp":".jpg");
+        res({name:ofBaseName(file.name)+ext,blob:blob,oldSize:file.size});
+      },outType,q);
+    };
+    img.onerror=function(){URL.revokeObjectURL(url);res(null);};
+    img.src=url;
+  });
+}
+function renderImgList(){
+  var box=$("#imgList");box.innerHTML="";
+  OF_IMG.items.forEach(function(it){
+    var row=document.createElement("div");row.className="of-fileitem";
+    var left=document.createElement("div");left.style.minWidth="0";
+    var nm=document.createElement("div");nm.className="fname";nm.textContent=it.name;
+    var meta=document.createElement("div");meta.className="meta";meta.textContent=ofFmtSize(it.oldSize)+" → "+ofFmtSize(it.blob.size);
+    left.appendChild(nm);left.appendChild(meta);
+    var btn=document.createElement("button");btn.className="btn ghost sm";btn.type="button";btn.textContent="下载";
+    btn.addEventListener("click",function(){ofDownload(it.blob,it.name);});
+    row.appendChild(left);row.appendChild(btn);box.appendChild(row);
+  });
+}
+$("#imgRun").addEventListener("click",function(){
+  var input=$("#imgFiles");
+  if(input.files&&input.files.length)compressImages(Array.prototype.slice.call(input.files));
+  else toast("请先选择图片");
+});
+$("#imgZip").addEventListener("click",function(){if(OF_lastOutputs.length)ofZipOutputs(OF_lastOutputs,"压缩图片.zip").catch(function(){toast("打包失败");});});
+$("#imgToFolder").addEventListener("click",function(){writeOutputs(OF_lastOutputs);});
+
+/* ---- 批量：重命名 ---- */
+ofBindDrop("rnDrop","rnFiles",function(files){OF_RN.files=Array.prototype.slice.call(files);toast("已选择 "+OF_RN.files.length+" 个文件");});
+function buildNewName(file,idx,used){
+  var mode=$("#rnMode").value,prefix=$("#rnPrefix").value;
+  var start=parseInt($("#rnStart").value,10)||0,pad=parseInt($("#rnPad").value,10)||0;
+  var find=$("#rnFind").value,repl=$("#rnRepl").value;
+  var base=ofBaseName(file.name),ext=ofExt(file.name),seq=String(start+idx);
+  while(seq.length<pad)seq="0"+seq;
+  var name;
+  if(mode==="seqPrefix")name=prefix+seq;
+  else if(mode==="seqAppend")name=base+"_"+seq;
+  else if(mode==="prefixName")name=prefix+base;
+  else name=find?base.split(find).join(repl):base;
+  name=name+ext;
+  var key=name.toLowerCase(),n=1;
+  while(used[key]){name=ofBaseName(name)+"("+(n++)+")"+ext;key=name.toLowerCase();}
+  used[key]=1;return name;
+}
+$("#rnPreview").addEventListener("click",function(){
+  if(!OF_RN.files.length)return toast("请先选择文件");
+  var used={};
+  OF_RN.pairs=OF_RN.files.map(function(f,i){return {file:f,name:buildNewName(f,i,used)};});
+  var box=$("#rnList");box.innerHTML="";
+  OF_RN.pairs.forEach(function(p){
+    var row=document.createElement("div");row.className="of-fileitem";
+    var left=document.createElement("div");left.style.minWidth="0";
+    var nm=document.createElement("div");nm.className="fname";
+    nm.textContent=p.file.name+"  →  "+p.name;left.appendChild(nm);
+    row.appendChild(left);box.appendChild(row);
+  });
+  $("#rnZip").hidden=false;$("#rnToFolder").hidden=!OF_DIR;
+});
+$("#rnZip").addEventListener("click",function(){
+  if(!OF_RN.pairs.length)return;
+  var outputs=OF_RN.pairs.map(function(p){return {name:p.name,blob:p.file};});
+  ofZipOutputs(outputs,"重命名文件.zip").catch(function(){toast("打包失败");});
+});
+$("#rnToFolder").addEventListener("click",function(){
+  writeOutputs(OF_RN.pairs.map(function(p){return {name:p.name,blob:p.file};}));
+});
+
+/* ---- ZIP 打包 ---- */
+$("#zipGo").addEventListener("click",function(){
+  var a=$("#zipFiles").files,b=$("#zipDir").files,files=[];
+  for(var i=0;i<a.length;i++)files.push(a[i]);
+  for(var j=0;j<b.length;j++)files.push(b[j]);
+  if(!files.length)return toast("请先选择文件或文件夹");
+  $("#zipStat").textContent="打包中…";
+  ofLib("jszip").then(function(){
+    var zip=new JSZip();
+    files.forEach(function(f){var path=(f.webkitRelativePath&&f.webkitRelativePath.indexOf("/")>=0)?f.webkitRelativePath:f.name;zip.file(path,f);});
+    return zip.generateAsync({type:"blob"});
+  }).then(function(blob){
+    ofDownload(blob,"打包文件.zip");
+    $("#zipStat").textContent="完成，共 "+files.length+" 个文件";
+  }).catch(function(){$("#zipStat").textContent="";toast("打包失败");});
+});
+
+/* ---- 公文生成 ---- */
+var W_TPL={
+  notice:{title:"关于开展相关工作的通知",to:"各部门、全体同事：",body:"为推进相关工作，现将有关事项通知如下：\n一、工作内容：\n二、时间安排：\n三、有关要求：\n请遵照执行。",sign:"（部门名称）"},
+  leave:{title:"请假条",to:"尊敬的领导：",body:"因个人事务，需请假　天，自　年　月　日至　年　月　日。请假期间工作已妥善交接，恳请批准。",sign:"请假人："},
+  email:{title:"",to:"您好：",body:"\n\n祝工作顺利！",sign:""},
+  meeting:{title:"会议纪要",to:"",body:"会议时间：\n会议地点：\n参会人员：\n主持人：\n\n一、会议议题\n\n二、讨论要点\n\n三、决议事项\n1.\n2.\n\n四、待办分工\n事项 / 负责人 / 完成时间",sign:"记录人："},
+  free:{title:"",to:"",body:"",sign:""}
+};
+function fillTpl(k){
+  var t=W_TPL[k]||{};
+  $("#wTitle").value=t.title||"";$("#wTo").value=t.to||"";$("#wBody").value=t.body||"";$("#wSign").value=t.sign||"";
+  renderWord();
+}
+function wordInner(){
+  var title=$("#wTitle").value.trim(),to=$("#wTo").value.trim(),body=$("#wBody").value,sign=$("#wSign").value.trim(),date=$("#wDate").value;
+  var h="";
+  if(title)h+="<h1>"+ofEsc(title)+"</h1>";
+  if(to)h+='<p class="w-to">'+ofEsc(to)+"</p>";
+  if(body.trim())h+='<div class="w-body">'+ofEsc(body)+"</div>";
+  if(sign||date)h+='<p class="w-sign">'+ofEsc(sign)+(date?"　"+ofEsc(date):"")+"</p>";
+  return h||'<div style="color:#9aa0aa">填写内容后点“生成预览”，也可以直接在此区域编辑。</div>';
+}
+function renderWord(){$("#wPreview").innerHTML=wordInner();}
+var wTpl=$("#wTpl");
+wTpl.addEventListener("focus",function(){this._prev=this.value;});
+wTpl.addEventListener("change",function(){
+  if($("#wBody").value.trim()&&!window.confirm("切换模板会替换当前填写内容，确定继续？")){this.value=this._prev||"notice";return;}
+  fillTpl(this.value);
+});
+$("#wGen").addEventListener("click",renderWord);
+$("#wDoc").addEventListener("click",function(){
+  var title=$("#wTitle").value.trim()||"公文";
+  var html='<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40"><head><meta charset="utf-8"><title>'+ofEsc(title)+'</title><style>body{font-family:"宋体",SimSun,serif;font-size:14.5px;line-height:1.9;}h1{text-align:center;font-size:20px;} .w-body{text-indent:2em;white-space:pre-wrap;} .w-sign{text-align:right;}</style></head><body>'+$("#wPreview").innerHTML+"</body></html>";
+  ofDownload(new Blob(["\uFEFF",html],{type:"application/msword;charset=utf-8"}),title+".doc");
+});
+$("#wCopy").addEventListener("click",function(){ofCopyText($("#wPreview").innerText).then(function(){toast("已复制全文");});});
+$("#wTxt").addEventListener("click",function(){var t=$("#wPreview").innerText;if(!t.trim())return toast("暂无内容");ofDownload(new Blob([t],{type:"text/plain;charset=utf-8"}),($("#wTitle").value.trim()||"公文")+".txt");});
+(function(){var d=new Date();$("#wDate").value=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");fillTpl("notice");})();
+
+/* ---- 新建表格 ---- */
+function tCell(tag,text){var c=document.createElement(tag);c.contentEditable="true";if(text!=null)c.textContent=text;return c;}
+function tBuild(rows,cols){
+  rows=Math.max(1,rows||1);cols=Math.max(1,cols||1);
+  var t=$("#tGrid");t.innerHTML="";
+  var thead=document.createElement("thead"),tb=document.createElement("tbody"),hr=document.createElement("tr");
+  for(var c=0;c<cols;c++)hr.appendChild(tCell("th",""));
+  thead.appendChild(hr);
+  for(var r=1;r<rows;r++){var tr=document.createElement("tr");for(var cc=0;cc<cols;cc++)tr.appendChild(tCell("td",""));tb.appendChild(tr);}
+  t.appendChild(thead);t.appendChild(tb);
+}
+$("#tBuild").addEventListener("click",function(){tBuild(parseInt($("#tRows").value,10)||8,parseInt($("#tCols").value,10)||4);});
+$("#tAddR").addEventListener("click",function(){var tb=$("#tGrid").getElementsByTagName("tbody")[0];if(tb){var tr=document.createElement("tr");var n=$("#tGrid").rows[0].cells.length;for(var i=0;i<n;i++)tr.appendChild(tCell("td",""));tb.appendChild(tr);}});
+$("#tAddC").addEventListener("click",function(){var t=$("#tGrid");for(var i=0;i<t.rows.length;i++)t.rows[i].appendChild(tCell(i===0?"th":"td",""));});
+$("#tDelR").addEventListener("click",function(){var t=$("#tGrid");if(t.rows.length>1)t.deleteRow(t.rows.length-1);});
+$("#tDelC").addEventListener("click",function(){var t=$("#tGrid");if(t.rows[0].cells.length>1){for(var i=0;i<t.rows.length;i++)t.rows[i].removeChild(t.rows[i].lastChild);}});
+function tAoa(){
+  var aoa=[],t=$("#tGrid");
+  for(var r=0;r<t.rows.length;r++){var row=[];for(var c=0;c<t.rows[r].cells.length;c++)row.push(t.rows[r].cells[c].textContent);aoa.push(row);}
+  return aoa;
+}
+$("#tXlsx").addEventListener("click",function(){
+  ofLib("xlsx").then(function(){
+    var ws=XLSX.utils.aoa_to_sheet(tAoa()),wb=XLSX.utils.book_new();
+    XLSX.utils.book_append_sheet(wb,ws,"Sheet1");
+    var out=XLSX.write(wb,{bookType:"xlsx",type:"array"});
+    ofDownload(new Blob([out],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}),"新建表格.xlsx");
+  });
+});
+$("#tCsv").addEventListener("click",function(){
+  var ws=XLSX.utils.aoa_to_sheet(tAoa());
+  ofDownload(new Blob(["\uFEFF"+XLSX.utils.sheet_to_csv(ws)],{type:"text/csv;charset=utf-8"}),"新建表格.csv");
+});
+tBuild(8,4);
+
+/* ---- 文件夹联动 ---- */
+function safeFileName(n){return String(n).replace(/[\\/:*?"<>|]/g,"_");}
+if(!window.showDirectoryPicker){$("#fSupported").hidden=true;$("#fUnsupported").hidden=false;}
+$("#fPick").addEventListener("click",async function(){
+  try{
+    OF_DIR=await window.showDirectoryPicker({mode:"readwrite"});
+    $("#fDir").textContent="已选择："+OF_DIR.name;
+    $("#fWriteLast").hidden=!OF_lastOutputs.length;
+    $("#imgToFolder").hidden=!(OF_IMG.items.length);
+    $("#rnToFolder").hidden=!(OF_RN.pairs.length);
+    listDir(OF_DIR);
+  }catch(e){if(e&&e.name!=="AbortError")toast("打开文件夹失败，需新版 Chrome/Edge 并授权");}
+});
+async function listDir(dir){
+  var box=$("#fList");box.innerHTML='<div class="of-kv">读取目录中…</div>';
+  var entries=[];
+  try{for await(var en of dir.values())entries.push(en);}catch(e){}
+  box.innerHTML="";
+  var files=entries.filter(function(en){return en.kind==="file";});
+  if(!files.length){box.textContent="（该文件夹下暂无文件）";return;}
+  files.slice(0,200).forEach(function(en){
+    en.getFile().then(function(f){
+      var row=document.createElement("div");row.className="of-fileitem of-diritem";
+      var left=document.createElement("div");left.style.minWidth="0";
+      var nm=document.createElement("div");nm.className="fname";nm.textContent=f.name;
+      var meta=document.createElement("div");meta.className="meta";meta.textContent=ofFmtSize(f.size)+"（点击读取到文本框）";
+      left.appendChild(nm);left.appendChild(meta);row.appendChild(left);
+      if(/\.(txt|csv|json|md|log|xml|html?)$/i.test(f.name)){
+        row.addEventListener("click",function(){f.text().then(function(t){$("#fMemoName").value=f.name;$("#fMemoText").value=t;toast("已读取 "+f.name);});});
+      }
+      box.appendChild(row);
+    }).catch(function(){});
+  });
+}
+async function writeOutputs(outputs){
+  if(!outputs||!outputs.length)return toast("还没有可写入的处理结果");
+  if(!OF_DIR)return toast("请先在“文件夹联动”选择工作文件夹");
+  try{
+    var sub=await OF_DIR.getDirectoryHandle("小执输出",{create:true});
+    for(var i=0;i<outputs.length;i++){
+      var fh=await sub.getFileHandle(safeFileName(outputs[i].name),{create:true});
+      var w=await fh.createWritable();
+      await w.write(outputs[i].blob);await w.close();
+    }
+    toast("已写入 "+outputs.length+" 个文件到「小执输出」");
+  }catch(e){toast("写入失败：浏览器不支持或未授予写入权限");}
+}
+$("#fWriteLast").addEventListener("click",function(){writeOutputs(OF_lastOutputs);});
+$("#fMemoSave").addEventListener("click",async function(){
+  var name=$("#fMemoName").value.trim(),text=$("#fMemoText").value;
+  if(!OF_DIR)return toast("请先选择文件夹");
+  if(!name)return toast("请填写文件名");
+  try{
+    var fh=await OF_DIR.getFileHandle(safeFileName(name),{create:true});
+    var w=await fh.createWritable();
+    await w.write(new Blob([text],{type:"text/plain;charset=utf-8"}));await w.close();
+    toast("已保存 "+name);listDir(OF_DIR);
+  }catch(e){toast("保存失败");}
+});
 
 syncModeUI();renderSidebar();renderMessages();autoGrow();
 </script>
